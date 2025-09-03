@@ -11,12 +11,12 @@ const app = express();
 app.use(cors({
   origin: function (origin, callback) {
     const allowedOrigins = [
-      'https://mediaapp-production.up.railway.app',
-      'https://linkupcode-6hb2m4xs2-mohsan-alis-projects-a2ecac61.vercel.app',
-      'https://linkup-git-main-mohsan-alis-projects-a2ecac61.vercel.app',
-      'https://link-up-n13j-git-main-mohsan-alis-projects-a2ecac61.vercel.app',
-      'https://link-up-n13j-1oj5lnthl-mohsan-alis-projects-a2ecac61.vercel.app',
-      'https://link-up-7bgc-git-main-mohsan-alis-projects-a2ecac61.vercel.app',
+      // 'https://mediaapp-production.up.railway.app',
+      // 'https://linkupcode-6hb2m4xs2-mohsan-alis-projects-a2ecac61.vercel.app',
+      // 'https://linkup-git-main-mohsan-alis-projects-a2ecac61.vercel.app',
+      // 'https://link-up-n13j-git-main-mohsan-alis-projects-a2ecac61.vercel.app',
+      // 'https://link-up-n13j-1oj5lnthl-mohsan-alis-projects-a2ecac61.vercel.app',
+      // 'https://link-up-7bgc-git-main-mohsan-alis-projects-a2ecac61.vercel.app',
       'http://localhost:3000', // Allow local dev
     ];
     // Allow all Vercel preview URLs for your project
